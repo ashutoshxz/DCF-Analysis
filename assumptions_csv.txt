@@ -1,0 +1,142 @@
+Category,Parameter,Value,Unit,Description,Source/Rationale
+MODEL_CONFIG,Currency,INR,Currency Code,Indian Rupees,India market focus
+MODEL_CONFIG,Forecast Years,5,Years,Projection period,Standard DCF horizon
+MODEL_CONFIG,Time Step,Annual,Frequency,Annual projections,Simplified annual model
+MODEL_CONFIG,Monthly Cohort Detail,TRUE,Boolean,Include monthly cohort analysis,Enhanced granularity
+MODEL_CONFIG,Monthly Cohort Months,24,Months,Months to model in detail,First 24 months critical
+
+CUSTOMER_ECONOMICS,Starting Customers,50000,Count,Initial customer base at Year 0,Assumed existing user base
+CUSTOMER_ECONOMICS,New Customers Y1,75000,Count,New customer acquisitions Year 1,Moderate growth assumption
+CUSTOMER_ECONOMICS,New Customers Y2,95000,Count,New customer acquisitions Year 2,27% YoY growth
+CUSTOMER_ECONOMICS,New Customers Y3,120000,Count,New customer acquisitions Year 3,26% YoY growth
+CUSTOMER_ECONOMICS,New Customers Y4,150000,Count,New customer acquisitions Year 4,25% YoY growth
+CUSTOMER_ECONOMICS,New Customers Y5,180000,Count,New customer acquisitions Year 5,20% YoY growth
+CUSTOMER_ECONOMICS,ARPU Monthly,1200,INR,Average revenue per user per month,Realistic India e-commerce ARPU
+CUSTOMER_ECONOMICS,ARPU Growth YoY,8.0,Percent,Annual ARPU growth rate,Premiumization + category expansion
+CUSTOMER_ECONOMICS,Gross Margin,58.0,Percent,Gross profit margin,After COGS and fulfillment
+CUSTOMER_ECONOMICS,Avg Order Value,1500,INR,Average order value,Per transaction
+CUSTOMER_ECONOMICS,Orders Per Customer Annual,9.6,Count,Average orders per customer per year,~0.8 orders/month
+
+RETENTION_CURVE,Month 0,100.0,Percent,Retention at acquisition,By definition
+RETENTION_CURVE,Month 1,82.0,Percent,Retention after 1 month,Lower than US (promotion-driven)
+RETENTION_CURVE,Month 2,71.0,Percent,Retention after 2 months,Steep initial drop-off
+RETENTION_CURVE,Month 3,64.0,Percent,Retention after 3 months,Stabilizing
+RETENTION_CURVE,Month 4,59.0,Percent,Retention after 4 months,Continued decline
+RETENTION_CURVE,Month 5,55.0,Percent,Retention after 5 months,Slowing churn rate
+RETENTION_CURVE,Month 6,52.0,Percent,Retention after 6 months,Long-term cohort forming
+RETENTION_CURVE,Month 7,49.0,Percent,Retention after 7 months,
+RETENTION_CURVE,Month 8,47.0,Percent,Retention after 8 months,
+RETENTION_CURVE,Month 9,45.0,Percent,Retention after 9 months,
+RETENTION_CURVE,Month 10,43.0,Percent,Retention after 10 months,
+RETENTION_CURVE,Month 11,42.0,Percent,Retention after 11 months,
+RETENTION_CURVE,Month 12,40.0,Percent,Retention after 12 months,First year anniversary
+
+ACQUISITION,Paid Search Google CAC,950,INR,CAC for Google Ads,Higher CPC in India market
+ACQUISITION,Paid Social Meta CAC,750,INR,CAC for Facebook/Meta,Efficient targeting
+ACQUISITION,Paid Social Instagram CAC,850,INR,CAC for Instagram,Premium audience
+ACQUISITION,Performance Marketing CAC,1100,INR,CAC for performance networks,Affiliate/CPA networks
+ACQUISITION,Organic SEO CAC,180,INR,CAC for organic search,Content + technical SEO
+ACQUISITION,Referral CAC,320,INR,CAC for referral program,Incentive costs
+ACQUISITION,Influencer CAC,680,INR,CAC for influencer marketing,Micro-influencer focus
+ACQUISITION,Cashback Offers CAC,420,INR,CAC for cashback campaigns,Promotional spend
+ACQUISITION,Paid Search Mix,25.0,Percent,Channel mix - Paid Search,Largest paid channel
+ACQUISITION,Paid Social Meta Mix,20.0,Percent,Channel mix - Meta,Second largest
+ACQUISITION,Paid Social Instagram Mix,15.0,Percent,Channel mix - Instagram,Growing channel
+ACQUISITION,Performance Marketing Mix,10.0,Percent,Channel mix - Performance,Supplementary
+ACQUISITION,Organic SEO Mix,12.0,Percent,Channel mix - Organic,Building over time
+ACQUISITION,Referral Mix,8.0,Percent,Channel mix - Referral,Word of mouth
+ACQUISITION,Influencer Mix,6.0,Percent,Channel mix - Influencer,Brand building
+ACQUISITION,Cashback Mix,4.0,Percent,Channel mix - Cashback,Customer acquisition
+ACQUISITION,Blended CAC,745,INR,Weighted average CAC,Calculated from mix
+
+OPERATING_COSTS,Marketing & S&M % Revenue,28.0,Percent,Marketing and sales as % of revenue,Higher than US due to competition
+OPERATING_COSTS,G&A Fixed Annual,35000000,INR,Fixed general & admin costs,Office lease technology etc
+OPERATING_COSTS,G&A Variable % Revenue,9.0,Percent,Variable G&A as % of revenue,Customer support scaling
+OPERATING_COSTS,R&D % Revenue,10.0,Percent,Technology and product development,App platform infrastructure
+OPERATING_COSTS,Fulfillment Per Order,65,INR,Logistics cost per order,Weighted average across zones
+OPERATING_COSTS,Orders Per Customer Annual,9.6,Count,Average orders per customer,0.8 per month
+OPERATING_COSTS,COD Order Mix,35.0,Percent,Cash on delivery orders %,Declining from 50%+ industry
+OPERATING_COSTS,RTO Rate,12.0,Percent,Return to origin rate,Failed deliveries
+OPERATING_COSTS,RTO Cost Per Order,85,INR,Cost per RTO attempt,Reverse logistics
+
+INDIA_COSTS,Metro Zone Cost,55,INR,Fulfillment cost - Metro cities,Mumbai Delhi Bangalore etc
+INDIA_COSTS,Metro Zone Mix,45.0,Percent,Orders from metro cities,Dense infrastructure
+INDIA_COSTS,Tier 1 Zone Cost,65,INR,Fulfillment cost - Tier 1 cities,Pune Ahmedabad Jaipur etc
+INDIA_COSTS,Tier 1 Zone Mix,30.0,Percent,Orders from tier 1 cities,Growing segment
+INDIA_COSTS,Tier 2/3 Zone Cost,85,INR,Fulfillment cost - Tier 2/3,Smaller cities/towns
+INDIA_COSTS,Tier 2/3 Zone Mix,25.0,Percent,Orders from tier 2/3,Expansion opportunity
+INDIA_COSTS,UPI Payment Share,40.0,Percent,UPI payment method share,NPCI platform
+INDIA_COSTS,UPI Fee Rate,0.0,Percent,UPI transaction fee,Zero MDR (subsidized)
+INDIA_COSTS,Cards Payment Share,25.0,Percent,Credit/debit card share,Traditional method
+INDIA_COSTS,Cards Fee Rate,2.0,Percent,Card transaction fee,Standard MDR
+INDIA_COSTS,Wallet Payment Share,15.0,Percent,Digital wallet share,Paytm PhonePe etc
+INDIA_COSTS,Wallet Fee Rate,1.5,Percent,Wallet transaction fee,Lower than cards
+INDIA_COSTS,COD Payment Share,15.0,Percent,Cash on delivery share,Still significant
+INDIA_COSTS,COD Fee Rate,4.5,Percent,COD handling fee,Cash collection cost
+INDIA_COSTS,BNPL Payment Share,5.0,Percent,Buy now pay later share,Emerging segment
+INDIA_COSTS,BNPL Fee Rate,3.5,Percent,BNPL transaction fee,Simpl Lazypay etc
+INDIA_COSTS,GST Rate,18.0,Percent,Goods and Services Tax,Standard rate
+INDIA_COSTS,GST Input Credit Recovery,75.0,Percent,Input tax credit recovery %,Not all ITC eligible
+INDIA_COSTS,TDS Rate,1.0,Percent,Tax deducted at source,E-commerce operators
+
+CAPEX_WC,CapEx % Revenue,6.0,Percent,Capital expenditure as % of revenue,Technology infrastructure
+CAPEX_WC,NWC Days Revenue,22,Days,Net working capital as days of revenue,India e-commerce typical
+CAPEX_WC,Inventory Days,35,Days,Days of inventory,Fast-moving goods
+CAPEX_WC,Receivables Days,8,Days,Days sales outstanding,Digital payment cycles
+CAPEX_WC,Payables Days,45,Days,Days payable outstanding,Vendor payment terms
+CAPEX_WC,Depreciation % CapEx,25.0,Percent,Depreciation rate on CapEx,4-year useful life
+
+VALUATION,Risk Free Rate,7.2,Percent,10-year G-Sec yield,India government bonds
+VALUATION,Equity Risk Premium,8.5,Percent,Market risk premium for India,Emerging market premium
+VALUATION,Beta,1.35,Multiplier,Company beta vs market,E-commerce sector beta
+VALUATION,Cost of Equity,18.68,Percent,Required return on equity,CAPM calculation
+VALUATION,Cost of Debt,10.5,Percent,Borrowing rate,India corporate debt
+VALUATION,Tax Rate,24.96,Percent,Effective corporate tax rate,25.17% with cess (new regime)
+VALUATION,Debt to Equity,20.0,Percent,Target capital structure,Mostly equity funded
+VALUATION,WACC,17.24,Percent,Weighted average cost of capital,Discount rate for DCF
+VALUATION,Terminal Growth Rate,8.0,Percent,Perpetual growth rate,India GDP + inflation
+VALUATION,Terminal EBITDA Multiple,10.0,Multiplier,Exit multiple for terminal value,Comparable transactions
+VALUATION,Net Debt,-25000000,INR,Net debt position (negative = cash),Cash-rich position
+
+SENSITIVITY_RANGES,Discount Rate Low,12.0,Percent,Lower bound for WACC sensitivity,Optimistic scenario
+SENSITIVITY_RANGES,Discount Rate Mid-Low,15.0,Percent,Mid-low WACC,
+SENSITIVITY_RANGES,Discount Rate Base,17.24,Percent,Base case WACC,
+SENSITIVITY_RANGES,Discount Rate Mid-High,20.0,Percent,Mid-high WACC,
+SENSITIVITY_RANGES,Discount Rate High,23.0,Percent,Upper bound WACC,Pessimistic scenario
+SENSITIVITY_RANGES,Terminal Growth Low,5.0,Percent,Lower bound terminal growth,Conservative
+SENSITIVITY_RANGES,Terminal Growth Mid-Low,6.5,Percent,Mid-low terminal growth,
+SENSITIVITY_RANGES,Terminal Growth Base,8.0,Percent,Base terminal growth,
+SENSITIVITY_RANGES,Terminal Growth Mid-High,9.5,Percent,Mid-high terminal growth,
+SENSITIVITY_RANGES,Terminal Growth High,11.0,Percent,Upper bound terminal growth,Aggressive
+
+SCENARIO_BEAR,New Customers Multiplier,0.65,Multiplier,Slower customer growth,35% below base
+SCENARIO_BEAR,ARPU Growth YoY,3.0,Percent,Lower ARPU growth,Minimal pricing power
+SCENARIO_BEAR,Gross Margin,52.0,Percent,Compressed margins,Price competition
+SCENARIO_BEAR,Retention Multiplier,0.88,Multiplier,Weaker retention,12% below base curve
+SCENARIO_BEAR,CAC Multiplier,1.35,Multiplier,Higher acquisition costs,35% above base
+SCENARIO_BEAR,COD Mix,45.0,Percent,Higher COD preference,Economic uncertainty
+SCENARIO_BEAR,RTO Rate,18.0,Percent,Higher return rate,Address quality issues
+
+SCENARIO_BASE,New Customers Multiplier,1.00,Multiplier,Base case customer growth,As modeled
+SCENARIO_BASE,ARPU Growth YoY,8.0,Percent,Base ARPU growth,Premiumization
+SCENARIO_BASE,Gross Margin,58.0,Percent,Base gross margin,Operational efficiency
+SCENARIO_BASE,Retention Multiplier,1.00,Multiplier,Base retention curve,As defined
+SCENARIO_BASE,CAC Multiplier,1.00,Multiplier,Base CAC,Blended rate
+SCENARIO_BASE,COD Mix,35.0,Percent,Base COD mix,Declining trend
+SCENARIO_BASE,RTO Rate,12.0,Percent,Base RTO rate,Operational improvements
+
+SCENARIO_BULL,New Customers Multiplier,1.40,Multiplier,Accelerated growth,40% above base
+SCENARIO_BULL,ARPU Growth YoY,12.0,Percent,Strong ARPU growth,Category expansion
+SCENARIO_BULL,Gross Margin,63.0,Percent,Improved margins,Scale economies
+SCENARIO_BULL,Retention Multiplier,1.12,Multiplier,Better retention,12% above base curve
+SCENARIO_BULL,CAC Multiplier,0.80,Multiplier,Efficient acquisition,20% below base
+SCENARIO_BULL,COD Mix,22.0,Percent,Lower COD preference,Digital payment adoption
+SCENARIO_BULL,RTO Rate,8.0,Percent,Lower return rate,Address verification
+
+MARKET_CONTEXT,Primary Markets,Metro + Tier 1,Text,Target customer geography,Urban focus initially
+MARKET_CONTEXT,Target Cities Count,7,Count,Major cities targeted,Top metros
+MARKET_CONTEXT,Serviceable Tier 2 Cities,45,Count,Expansion cities,Growth opportunity
+MARKET_CONTEXT,Internet Users Growth,15.0,Percent,Annual internet user growth,India digital adoption
+MARKET_CONTEXT,Digital Payments Adoption,85.0,Percent,Population using digital payments,UPI revolution
+MARKET_CONTEXT,Competitive Intensity,High,Text,Market competition level,Flipkart Amazon Meesho
+MARKET_CONTEXT,Regulatory Environment,Evolving,Text,Policy landscape,FDI GST e-commerce rules
